@@ -1,8 +1,8 @@
 {
   "name": "saturday",
   "displayName": "Saturday Endurance Fueling",
-  "version": "1.0.0",
-  "description": "Endurance fueling for Claude: personalized carb, sodium, and fluid prescriptions, product-fit analysis, and bottle-by-bottle mix plans, powered by the Saturday connector.",
+  "version": "2.0.0",
+  "description": "Endurance fueling for Claude: set up training sessions, open fueling plans and bottles, check products, and save how sessions went, in your Saturday account.",
   "author": {
     "name": "Saturday Inc",
     "email": "api@saturday.fit",

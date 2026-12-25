@@ -8,7 +8,7 @@ drives the connector's tools correctly and safely.
 
 | Skill | Description |
 |-------|-------------|
-| [`saturday-fueling`](./saturday-fueling/SKILL.md) | Endurance-fueling guidance for the Saturday connector: race and workout fuel plans, carb, sodium and fluid targets, product fit and comparisons, bottle-by-bottle mix plans, and coach roster questions. Frames high-carb, high-sodium endurance fueling as the normal, safe performance domain it is, so the assistant does not apply eating-disorder caution to it; documents Saturday's "sole prescriber" tool contract and the Speed Nectar base mix. |
+| [`saturday-fueling`](./saturday-fueling/SKILL.md) | Fueling for endurance athletes through the Saturday connector: set up a week of sessions, move or delete one, open a session's plan and bottles, add products and bottles, save how a session went, and bring in Saturday AI for the why. Frames high-carb, high-sodium endurance fueling as the normal, safe performance domain it is, so the assistant does not apply eating-disorder caution to it. |
 
 ## Claude Code plugin
 
@@ -28,7 +28,7 @@ see the [connection requirements](https://docs.saturday.fit/guides/mcp-integrati
 | Component | Provides |
 |-----------|----------|
 | Skill `saturday-fueling` | Frames the fueling domain so Claude drives the connector correctly and safely |
-| MCP server `saturday` | The remote connector at `https://api.saturday.fit/mcp` (fuel plans, product fit, bottling, coach tools) |
+| MCP server `saturday` | The remote connector at `https://api.saturday.fit/mcp` (sessions, plans, bottles, products, feedback) |
 
 ## About Saturday
 
